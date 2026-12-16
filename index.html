@@ -668,6 +668,55 @@
                 padding: 1.75rem 1.5rem;
             }
         }
+
+        /* DESIGNER CREDIT */
+        .designer-credit {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.75rem;
+            margin: 2.25rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid #242424;
+            max-width: 760px;
+            text-align: left;
+        }
+        .designer-credit img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #d4af8f;
+            flex-shrink: 0;
+        }
+        .designer-credit .credit-name {
+            color: #f5f5f5;
+            font-size: 1.5rem;
+            letter-spacing: 0.5px;
+        }
+        .designer-credit .credit-offer {
+            color: #d4af8f;
+            font-size: 1.3rem;
+            margin-top: 0.35rem;
+        }
+        .designer-credit .credit-scan {
+            color: #aaa;
+            font-size: 1rem;
+            margin-top: 0.35rem;
+        }
+        .designer-credit .credit-qr img {
+            width: 120px;
+            height: 120px;
+            border-radius: 8px;
+            border: none;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .designer-credit { flex-wrap: wrap; text-align: center; gap: 1rem; }
+            .designer-credit > div { flex-basis: 100%; order: -1; }
+            .designer-credit img, .designer-credit .credit-qr img { width: 100px; height: 100px; }
+        }
     </style>
 </head>
 <body>
@@ -937,7 +986,17 @@
 <footer>
     <p>&copy; 2026 Dream It Travel. All rights reserved. | Luxury Travel Planning & Experiences</p>
     <p style="margin-top: 0.5rem;">Travel Beyond the Ordinary.</p>
-    <p style="margin-top: 0.5rem; font-size: 0.8rem;">Site by Jennings Tech</p>
+    <div class="designer-credit">
+        <img src="images/eric-jennings.jpg" alt="Eric Jennings, Jennings Tech LLC">
+        <div>
+            <div class="credit-name">Website by Jennings Tech LLC</div>
+            <div class="credit-offer">Landing pages starting at $300</div>
+            <div class="credit-scan">Scan to get a quote</div>
+        </div>
+        <a href="mailto:ericjennings@jenningstechllc.com?subject=Landing%20Page%20Inquiry" class="credit-qr" aria-label="Email Jennings Tech LLC">
+            <img src="images/jennings-tech-qr.png" alt="QR code to email Jennings Tech LLC">
+        </a>
+    </div>
 </footer>
 
 </body>
